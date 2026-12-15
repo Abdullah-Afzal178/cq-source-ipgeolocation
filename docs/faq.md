@@ -14,7 +14,7 @@ Yes. Put IPv6 addresses in `ips` exactly as you would IPv4. Coverage varies by p
 
 ## Can I look up a domain name instead of an IP?
 
-No. Resolve the name to an address first and pass that. The plugin sends whatever you put in `ips` straight to the API.
+For the `ipgeolocation_ip_geolocation` table, yes, on a paid plan: the plugin sends each `ips` entry to the API as it is, the IP Geolocation API accepts a domain name, and the `domain` column holds the name you sent. A free API key gets an error for a domain. The security, abuse contact and ASN tables need IP addresses, so if the same `ips` list feeds them, resolve names to addresses first.
 
 ## What happens if one IP in the list fails?
 

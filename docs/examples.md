@@ -130,4 +130,4 @@ Go 1.26.5 or later is required.
 go test ./... -v
 ```
 
-The suite uses a stub HTTP server and needs no API key, so it runs offline and spends no credits. It covers spec validation, the API client's retry and rate limiting paths, response flattening for all five tables, and a completeness check that every API field reaches a column.
+The suite uses a stub HTTP server and needs no API key, so it runs offline and spends no credits. It covers spec validation, the API client's retry and rate limiting paths, response flattening for all five tables, and a completeness check that every API field the plugin maps reaches a column.
